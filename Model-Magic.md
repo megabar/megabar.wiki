@@ -1,4 +1,4 @@
-models have model displays and fields. Fields have field displays. Field Displays end up with an associated data display record; at this point either a 'textbox', or 'textread'.
+Models have model displays for each action: index, edit, new, and show. Models also have fields. Fields have field displays for index, edit, new and show too. Field Displays end up with an associated data display record; at this point either a 'textbox', or 'textread'.
 
 And yes, after you create a model you'd want to go create four model displays. After you create a field, you'd want to go create four field displays. After you create those field displays, you'd want a data display record for each of those.
 
