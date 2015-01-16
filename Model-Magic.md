@@ -14,9 +14,9 @@ In megabar/app/models/model.rb you'll see these that enable them to work even th
 
 
 Ok so while we're lookin there in model.rb... you'll see these:
-after_create :make_model_displays
-after_create :make_all_files
-after_save :make_model_displays
+`after_create :make_model_displays`
+`after_create :make_all_files`
+`after_save :make_model_displays`
 
 So after you create or save a model, it'll check whether you put a 'y' in any of those virtual attribute fields, check whether a corresponding model_display exists for that action, and then ModelDisplay.create it if it is supposed to.
 
