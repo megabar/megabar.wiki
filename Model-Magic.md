@@ -10,7 +10,7 @@ http://localhost.com:3000/mega-bar/models/new
 You'll see four index_model_display, edit_model_display, new_model_display, show_model_display fields. Those are "Virtual Attributes" http://railscasts.com/episodes/167-more-on-virtual-attributes
 
 In megabar/app/models/model.rb you'll see these that enable them to work even tho these aren't real fields and data isnt stored in the db
-attr_accessor :model_id, :new_model_display, :edit_model_display, :index_model_display, :show_model_display
+`attr_accessor :model_id, :new_model_display, :edit_model_display, :index_model_display, :show_model_display`
 
 
 Ok so while we're lookin there in model.rb... you'll see these:
