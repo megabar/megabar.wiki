@@ -4,6 +4,6 @@ MegaBar is a enterprise scale website and api building tool.
 
 Well, not quite yet. We're doing first things first. 
 
-In the end it will enable GUI based support for hundreds of models on hundreds of pages for hundreds of sites in a single instance, or just help you manage a few models one site.
+In the end it will enable GUI based support for hundreds of models on hundreds of pages for hundreds of sites in a single instance, or just help you manage a few models one site. 
 
-If you are a non-coding manager needing to get your data onto the web, MegaBar is right for you. If you are a coder who gets tired of inconsistent views, messy controllers and models, and know how it can take quite an effort just to add a field to a existing table, MegaBar may be right for you too. It empowers  powerful database driven rails apps thru a GUI that is consistent across all your models. 
+If you are a non-coding manager needing to get your data onto the web, MegaBar is right for you. If you are a coder who gets tired of inconsistent views, messy controllers and models, and know how it can take quite an effort just to add a field to a existing table, MegaBar may be right for you too. It takes rails conventions seriously, does much of the grunt work for you while clearing your model and controller files up for your custom business logic. It empowers powerful database driven rails apps thru a GUI that is consistent across all your models.  
