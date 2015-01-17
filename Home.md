@@ -4,7 +4,7 @@ MegaBar is a enterprise scale website and api building tool.
 
 Well, not quite yet. We're doing first things first. 
 
-In the end it will enable GUI based support for hundreds of models on hundreds of pages for hundreds of sites in a single instance, or just help you manage a few models one site. 
+MegaBar will enable GUI based support for hundreds of models on hundreds of pages for hundreds of sites in a single instance, or just help you manage a few models one site. 
 
 If you are a non-coding manager needing to get your data and data entry screens onto the web, MegaBar is right for you. If you are a coder who gets tired of inconsistent view code and DOM elements, messy controllers and models, and know how it can take quite an effort just to add a field to a existing table, MegaBar may be right for you too. 
 
