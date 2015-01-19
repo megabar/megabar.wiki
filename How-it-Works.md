@@ -2,8 +2,8 @@ Rails ActiveRecord based MVC development consists 3 basic parts Models, Views an
 
 * The router directs requests to controllers. 
 * Models are aware of which fields they controls in the database
-* Controllers which take requests and get what they need from the db thru the model and pass them on to the view. 
-* Views that take that information and render things. Either html for web pages, json for api's, etc.
+* Controllers take requests from the router, get what they need from the db thru the model, and pass this and other needed information on to the view. 
+* Views that take that information and render things: html for web pages, json for api's, etc.
 
 MegaBar supports MVC based Rails development thru a GUI. If you Model.create thru the GUI, you'll create not only a new record in the mega_bar_models table, a custom generator will create a new model file and a custom controller file. In addition, a migration will be created and run to create a new table if it is needed. Whenever you create a new 'Field' for your model thru the GUI it will create a migration to add that field to the database. 
 
