@@ -17,7 +17,7 @@ Starting from the top, the Routes that the mega_bar_model generator writes in yo
 
 This 'meta' information includes:
 * a record from the model table, 
-* a record from the mega_bar_model_displays table that corresponds to the model and the action ie ('index'), provide a header like 'Edit Your Thing' and define what records_format to display the record or records.
+* a record from the mega_bar_model_displays table that corresponds to the model and the action ie ('index'), provide a header like 'Your Things' and define what records_format to display the record or records.
 * records from the fields table associated with the model
 * records from the field_displays table associated with those fields and the current action (ie 'index') that hold the field's header.
 * records from various display tables like 'textboxes', 'textareas', 'selects', 'checkboxes' 'textreads' etc that define exactly how to display data.  
