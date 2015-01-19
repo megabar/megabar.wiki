@@ -22,7 +22,9 @@ This 'meta' information includes:
 * records from the field_displays table associated with those fields and the current action (ie 'index') that hold the field's header.
 * records from various display tables like 'textboxes', 'textareas', 'selects', 'checkboxes' 'textreads' etc that define exactly how to display data.  
 
+With all this information stored in the @mega_bar instance variable, the controller calls action specific methods (ie index) in the MegaBarConcern, gets all the records required, and renders them with the mega_bar.html.erb and partials. Sorting for columns in the grid format is provided for all models by the MegaBar module's application_helper. The MegaBar::MegaBarModelConcern helps genericize paths and routes. 
 
+That's about it! Dive into the files mentioned above to see the nitty gritty details, but well, generally you shouldn't have to, unless you are looking to enhance MegaBar itself. 
 
 
 
