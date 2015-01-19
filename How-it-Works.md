@@ -26,5 +26,4 @@ This 'meta' information includes:
 
 
 
-As MegaBar writes files to your file system, production systems should have Git installed so that these files can be committed back to your repo. At present this honestly makes this Engine unsuitable for environments like Heroku where your ability to control and write to a production server environment is limited. In the future, we'll provide methods to 
-MegaBar powered controllers
+As MegaBar writes files to your file system, production systems should have Git installed so that these files can be committed back to your repo. If that is not an option for your organization, you can limit yourself to creating new Models and Controllers in a development environment, and properly preparing your mega_bar.seeds.rb file for deployment. 
