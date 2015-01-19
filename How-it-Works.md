@@ -1,5 +1,6 @@
-Rails ActiveRecord based MVC development consists 3 basic parts, Models, Views and Controllers.
+Rails ActiveRecord based MVC development consists 3 basic parts Models, Views and Controllers, and a Router.
 
+* The router directs requests to controllers. 
 * Models are aware of which fields they controls in the database
 * Controllers which take requests and get what they need from the db thru the model and pass them on to the view. 
 * Views that take that information and render things. Either html for web pages, json for api's, etc.
