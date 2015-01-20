@@ -11,18 +11,20 @@ All MegaBar made Controllers inherit from the MegaBar::ApplicationController and
 
 MegaBarConcern holds generic index, new, edit and show methods that dry them up and keep them out of your controllers unless you need to override them for some reason. 
 
-So give it a try. Follow the installation instructions on the Github page and go ahead and create a model thru the GUI. 
+So give it a try. Follow the installation instructions on the Github page and go ahead and create a model thru the GUI. We'll use 'Wheel' as an example class.
 
-Starting from the top, the Routes that the mega_bar_model generator writes in your /config/routes.rb identify the controller and passes a model_id to get from the mega_bar_models table in the database. As a controller runs, the MegaBar::ApplicationController has a before_action that initializes the required Model and another before_action that then gets all the 'meta' information it will need to send to a view. 
+Starting from the top, the Routes that the mega_bar_model generator writes in your /config/routes.rb identify the controller and passes a model_id. A before_action in the MegaBar::ApplicationController determines the model constant based on the controller specified in the route. Another before_action then gets a bunch of 'meta' information it will need to send to a view. 
 
 This 'meta' information includes:
-* a record from the model table, 
-* a record from the mega_bar_model_displays table that corresponds to the model and the action ie ('index'), provide a header like 'Your Things' and define what records_format to display the record or records.
-* records from the fields table associated with the model
-* records from the field_displays table associated with those fields and the current action (ie 'index') that hold the field's header.
-* records from various display tables like 'textboxes', 'textareas', 'selects', 'checkboxes' 'textreads' etc that define exactly how to display data.  
+* a record from the mega_bar_model table
+* a record from the mega_bar_model_displays table that corresponds to the model and the action ie ('index'), provides a header like 'Your Wheels'. It also defines what records_format to display the record or records.
+* records from the mega_bar_fields table associated with the Wheels
+* records from the field_displays table associated with those fields and the current action (ie 'index') that hold the field's text header.
+* records from various display tables like 'textboxes', 'textareas', 'selects', 'checkboxes' 'textreads' etc that define exactly how to display the data coming from those fields.  
 
-With all this information stored in the @mega_bar instance variable, the controller calls action specific methods (ie index) in the MegaBarConcern, gets all the records required, and renders them with the mega_bar.html.erb and partials. Sorting for columns in the grid format is provided for all models by the MegaBar module's application_helper. The MegaBar::MegaBarModelConcern helps genericize paths and routes. 
+All this meta information gets stored in an instance variable called @mega_bar. 
+
+After that, the controller calls action specific methods (ie index) in the MegaBarConcern, gets all the records required, and renders them with the mega_bar.html.erb and partials. Sorting for columns in the grid format is provided for all models by the MegaBar module's application_helper. The MegaBar::MegaBarModelConcern helps genericize paths and routes. 
 
 That's about it! Dive into the files mentioned above to see the nitty gritty details, but well, generally you shouldn't have to, unless you are looking to enhance MegaBar itself. 
 
