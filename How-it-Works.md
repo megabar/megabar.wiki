@@ -13,7 +13,7 @@ MegaBarConcern holds generic index, new, edit and show methods that dry them up 
 
 So give it a try. Follow the installation instructions on the Github page and go ahead and create a model thru the GUI. 
 
-Starting from the top, the Routes that the mega_bar_model generator writes in your /config/routes.rb identify the controller and specify a model_id to get from the mega_bar_models table in the database. As a controller runs, the MegaBar::ApplicationController has a before_action that initializes the required Model and another before_action that then gets all the 'meta' information it will need to send to a view. 
+Starting from the top, the Routes that the mega_bar_model generator writes in your /config/routes.rb identify the controller and passes a model_id to get from the mega_bar_models table in the database. As a controller runs, the MegaBar::ApplicationController has a before_action that initializes the required Model and another before_action that then gets all the 'meta' information it will need to send to a view. 
 
 This 'meta' information includes:
 * a record from the model table, 
