@@ -31,7 +31,7 @@ About the same thing happens when you create a field. It'll check for field_disp
 
 So when megabar was first being built, that magic wasn't in place. So its likely to come across an existing model without all four its model displays or an existing field without all four of its field displays.  Some mildly intelligent defaults are in place now that weren't necessarily in place earlier as well. 
 
-There's some magic that creates those 'data display' records too. Any time you change the 'format' field of a field_display, it will run a after_save function in the FieldDisplay model file that runs a make_data_display function. That inserts it into the right table. If you enter 'select' it enters it into the selects table, if you enter 'textbox', it enters it into the textboxes table, 'textread' and it goes in the textreads table.
+There's some magic that creates those 'data display' records too. Any time you change the 'format' field of a field_display, it will run a after_save function in the FieldDisplay model file that runs the make_data_display function. That inserts it into the right table. If you enter 'select' it enters it into the selects table, if you enter 'textbox', it enters it into the textboxes table, 'textread' and it goes in the textreads table.
 
 Ok, so while we have that models.rb file open, and mentioned the after_create :make_all_files... that's some more pretty serious magic too. MegaBar has custom generators! You'll see in models.rb this line:
 
