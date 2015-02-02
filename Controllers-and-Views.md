@@ -18,7 +18,16 @@ So say now that you go to a page on your site: http://localhost:3000/friends. Th
 
 So open up that friends_controller (or any other mega_bar controller) and see what its like. 
 
+You'll see something like this:
 
+```
+module MegaBar
+  class FriendsController < MegaBar::ApplicationController
+    include MegaBarConcern
+  end
+end
+
+```
 
 Let's say you added three fields: first_name, last_name and known_since. IF you did that thru the GUI, you'd now also have some Field records and some Field Display records as well as having created and run some migrations. 
 
