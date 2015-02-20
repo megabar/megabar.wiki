@@ -1,13 +1,11 @@
 Seems reasonable that Models would have Fields, right?
 
-So what you see here is our list of models:
-
-http://localhost:3000/mega-bar/models
-
+So what you see here is our list of models:  
+http://localhost:3000/mega-bar/models  
 those are stored in mega_bar_models table.
 
-What you see here is our list of fields:
-http://localhost:3000/mega-bar/fields
+What you see here is our list of fields:  
+http://localhost:3000/mega-bar/fields  
 those are stored in mega_bar_fields table
 
 Each field there has a corresponding model_id. 
