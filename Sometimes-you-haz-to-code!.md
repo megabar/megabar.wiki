@@ -28,5 +28,5 @@ We'll keep a running list of things that actually take code to do.
         index
       end
     ````
-   Of course you'd also have to create a ModelDisplay for the Deals model setting the 'action' to 'featured'. And you'd have to make a FieldDisplay for each field you want displayed on your featured deals page. 
+   Of course in the GUI, you'd also have to create a ModelDisplay for the Deals model setting the 'action' to 'featured'. And you'd have to make a FieldDisplay for each field you want displayed on your featured deals page. 
 * Nested Resources. 
