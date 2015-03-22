@@ -8,10 +8,10 @@ If you've a form with a select menu that needs to have its options populated fro
 
     ````ruby
       def get_options
-      @options[:mega_bar_fields] =  {
-        model_id: Model.all.pluck("name, id"), 
-      }
-    end
+        @options[:mega_bar_fields] =  {
+          model_id: Model.all.pluck("name, id"), 
+        }
+      end
     ````
 
 * Create a custom action for a resource.
