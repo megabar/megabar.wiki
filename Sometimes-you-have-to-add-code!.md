@@ -5,7 +5,11 @@ If creating a page that only includes some flat html in a block, you'll have to 
      get '/some-path', to: 'flats#index'
 * Populate a select menu based on a query
 If you've a form with a select menu that needs to have its options populated from a query, add a get_options method to your controller that looks kinda like this:
-    @options[:mega_bar_fields] =  {
+
+    def get_options
+      @options[:mega_bar_fields] =  {
         model_id: Model.all.pluck("name, id"), 
-       }
+      }
+    end
+
 * Create a custom action for a resource.
