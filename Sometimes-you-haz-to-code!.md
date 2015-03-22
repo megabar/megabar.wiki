@@ -15,8 +15,16 @@ We'll keep a running list of things that actually take code to do.
 
 * Create a custom action for a resource. Let's say I have a Deals resource, but want to add a custom action for 'featured deals' at /deals/featured and on that page list deals where the featured field in the Feature model is set to 'y'. When the Deal model was created, MegaBar created a resource in your routes file. You'd want to edit your routes file and make the resource look like this:
 
-````ruby
-  resources :deals do 
-    get 'featured', on: :collection
-  end
-````
+    ````ruby
+      resources :deals do 
+        get 'featured', on: :collection
+      end
+    ````
+    Then you'd add a 'featured' method to your DealsController that looks like this:
+
+    ````ruby
+      def featured
+        @conditions.merge!({"featured"=>"y"});
+        index
+      end
+    ````
