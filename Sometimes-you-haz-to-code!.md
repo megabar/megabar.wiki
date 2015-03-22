@@ -29,4 +29,10 @@ We'll keep a running list of things that actually take code to do.
       end
     ````
    Of course in the GUI, you'd also have to create a ModelDisplay for the Deals model setting the 'action' to 'featured'. And you'd have to make a FieldDisplay for each field you want displayed on your featured deals page. 
-* Nested Resources. 
+* Nested Resources. MegaBar makes creating nested resource pages pretty easy. Most of the instructions are with the 'Create New Block' form. With a properly configured block on a properly configured page, you'll still have to edit your routes file and add the nested models there in a rails standard way.
+
+    ````ruby
+      resources :stores do
+        resources :deals
+      end
+    ````
