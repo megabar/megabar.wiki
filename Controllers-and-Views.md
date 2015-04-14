@@ -1,3 +1,6 @@
+
+OUT OF DATE
+
 Let's take a good dive into how MegaBar gets data onto pages. You'll want to have cloned the repo and mounted it onto another app before starting.
 
 Mega Bar stores information on how the data for a given piece of data will **look** in four main tables in your database: mega_bar_models, mega_bar_fields, mega_bar_model_displays and mega_bar_field_displays. It will take that meta-information and format a page and then put your data in it.
