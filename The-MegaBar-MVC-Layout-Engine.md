@@ -8,3 +8,4 @@ The MegaBar Layout Engine is middleware that brings scalability to all this by a
 
 The middleware first gets a list of pages from the database. It then matches the proper page record with the request. The middleware then queries to get Layouts assigned to that Page. Once it knows the proper layout, it queries one more time to get a list of 'blocks', which have a one-to-one relationship with controllers, to run for that layout. 
 
+Best of all, this control is completely managed thru the GUI, so non coders can easily create sites full of pages. The MegaBar Layout engine easily supports deeply nested routes. Just follow the installation instructions and you will be set to build your site.
